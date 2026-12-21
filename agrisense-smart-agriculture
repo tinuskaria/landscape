@@ -1,1 +1,13 @@
 
+agrisense-smart-agriculture/
+│
+├── index.html
+├── package.json
+├── .gitignore
+├── LICENSE
+├── README.md
+│
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    └── styles.css
